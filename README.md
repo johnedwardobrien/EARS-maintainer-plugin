@@ -1,4 +1,4 @@
-# EARS Central Ledger Prose Markdown Plugin Maintainer
+# EARS Prose Markdown Plugin Maintainer
 
 A Cursor plugin that keeps another Cursor plugin logically consistent. It turns every logic-bearing markdown file (skills, rules, references, agents, commands) into one master document of chained EARS statements and checks each later change against that document.
 
