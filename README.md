@@ -2,6 +2,8 @@
 
 A Cursor plugin that keeps another Cursor plugin logically consistent. It turns every logic-bearing markdown file (skills, rules, references, agents, commands) into one master document of chained EARS statements and checks each later change against that document.
 
+Based on the work of [Alistair Mavin and the team at Rolls-Royce](https://alistairmavin.com/ears/)
+
 ## Lifecycle
 
 1. **Install.** Nothing happens yet. The rules do nothing until `spec/EARS.md` exists.
