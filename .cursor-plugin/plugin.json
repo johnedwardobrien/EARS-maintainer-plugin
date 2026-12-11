@@ -1,0 +1,9 @@
+{
+  "name": "ears-maintainer",
+  "version": "0.1.0",
+  "description": "Compiles a Cursor plugin's skills, rules, and references into a master EARS (Easy Approach to Requirements Syntax) spec, then checks every change against it for logical contradictions.",
+  "license": "See LICENSE",
+  "keywords": ["ears", "requirements", "spec", "consistency", "plugin-maintenance"],
+  "skills": "./skills/",
+  "rules": "./rules/"
+}

@@ -1,0 +1,8 @@
+---
+description: Plans in EARS-initialized repos must start with EARS findings and proposed spec updates
+alwaysApply: true
+---
+
+# EARS Plan Header
+
+When you create or update a plan in a repo whose plugin root contains `spec/EARS.md`, follow the `ears-update-plan` skill. The plan must open with "## EARS Findings and Proposed Spec Updates", and that section must come before any other content.

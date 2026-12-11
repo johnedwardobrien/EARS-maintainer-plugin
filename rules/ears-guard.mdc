@@ -1,0 +1,12 @@
+---
+description: Enforce EARS spec consistency in plugin repos that have been initialized with ears-maintainer
+alwaysApply: true
+---
+
+# EARS Guard
+
+- If `spec/EARS.md` does not exist at the plugin root, then do nothing. Do not auto-initialize, and do not suggest `ears-init` unless the user asks about EARS.
+- If `spec/EARS.md` exists, then before any file edit or plan in this repo, apply the `ears-check` skill.
+- When `ears-check` finds a contradiction or ambiguity, ask the user with AskQuestion before editing.
+- After completing any change to in-scope markdown, run `ears-compile` in incremental mode so that `spec/` stays in sync.
+- Never hand-edit `spec/EARS.md` or `spec/sources.json` outside `ears-compile`.

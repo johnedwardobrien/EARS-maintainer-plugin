@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "pluginRoot": ".",
+  "compiledAt": "2026-12-10T19:30:00-08:00",
+  "files": [
+    { "path": ".cursor-plugin/plugin.json", "section": "MF", "sha256": "0a3c5988f9d60bb301df73c35ac09c0010fbcd899c0deffac71712a2613a343e", "compiledAt": "2026-12-10T19:30:00-08:00", "statements": ["MF-plugin-001"], "nextId": 2 },
+    { "path": "rules/ears-guard.mdc", "section": "RU", "sha256": "b93f048294080f15f993b14500ffbf1453a5a3a0c79ae4644beb8160cf557967", "compiledAt": "2026-12-10T19:30:00-08:00", "statements": ["RU-ears-guard-001", "RU-ears-guard-002", "RU-ears-guard-003", "RU-ears-guard-004", "RU-ears-guard-005", "RU-ears-guard-006"], "nextId": 7 },
+    { "path": "rules/ears-plan-header.mdc", "section": "RU", "sha256": "89561cd4299fedaf77fc1693a2acff6a4f0751bad47c845171263f994ea154ae", "compiledAt": "2026-12-10T19:30:00-08:00", "statements": ["RU-ears-plan-header-001"], "nextId": 2 },
+    { "path": "skills/ears-check/SKILL.md", "section": "SK", "sha256": "06f7a07298f3fb9cb43f752fb0069852a561dd4480eebac3d9d96c3edaa8651a", "compiledAt": "2026-12-10T19:30:00-08:00", "statements": ["SK-ears-check-001", "SK-ears-check-002", "SK-ears-check-003", "SK-ears-check-004", "SK-ears-check-005", "SK-ears-check-006", "SK-ears-check-007", "SK-ears-check-008", "SK-ears-check-009"], "nextId": 10 },
+    { "path": "skills/ears-compile/SKILL.md", "section": "SK", "sha256": "f20f49bfee15d6837d25d1fbceab6724e41fb0ac09e65a176aaa95655d4e26f0", "compiledAt": "2026-12-10T19:30:00-08:00", "statements": ["SK-ears-compile-001", "SK-ears-compile-002", "SK-ears-compile-003", "SK-ears-compile-004", "SK-ears-compile-005", "SK-ears-compile-006", "SK-ears-compile-007", "SK-ears-compile-008", "SK-ears-compile-009", "SK-ears-compile-010", "SK-ears-compile-011", "SK-ears-compile-012"], "nextId": 13 },
+    { "path": "skills/ears-init/SKILL.md", "section": "SK", "sha256": "2287d1092882c5b9a298141e29f9988fbb4c6e0c62154715707e89edd21dc53a", "compiledAt": "2026-12-10T19:30:00-08:00", "statements": ["SK-ears-init-001", "SK-ears-init-002", "SK-ears-init-003", "SK-ears-init-004", "SK-ears-init-005", "SK-ears-init-006", "SK-ears-init-007", "SK-ears-init-008", "SK-ears-init-009"], "nextId": 10 },
+    { "path": "skills/ears-update-plan/SKILL.md", "section": "SK", "sha256": "0a5c1a2087d6a63a684aafa94c37435174c329811240ccdd030fe8124a6dad51", "compiledAt": "2026-12-10T19:30:00-08:00", "statements": ["SK-ears-update-plan-001", "SK-ears-update-plan-002", "SK-ears-update-plan-003", "SK-ears-update-plan-004"], "nextId": 5 },
+    { "path": "references/ears-syntax.md", "section": "RF", "sha256": "9ae90296a1ebf051004ab2d1a7e8ca1a77b78e41c28031ac1bb82b9843b22706", "compiledAt": "2026-12-10T19:30:00-08:00", "statements": ["RF-ears-syntax-001", "RF-ears-syntax-002", "RF-ears-syntax-003", "RF-ears-syntax-004"], "nextId": 5 },
+    { "path": "references/spec-format.md", "section": "RF", "sha256": "475c1790c45de961532cfd7e644a2bd157d27a2044e27dc59c15c89b9da2b771", "compiledAt": "2026-12-10T19:30:00-08:00", "statements": ["RF-spec-format-001", "RF-spec-format-002"], "nextId": 3 },
+    { "path": "README.md", "section": "OT", "sha256": "d9a8533b4cea6226ca26889b811d6343d158b7856f128e97f42c7c27912ec611", "compiledAt": "2026-12-10T19:30:00-08:00", "statements": ["OT-README-001"], "nextId": 2 }
+  ]
+}
