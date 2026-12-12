@@ -205,7 +205,7 @@ _None._
   - Depends: RU-ears-guard-001
 #### 6.1.2 Targeted usage
 - **OT-README-002** — When the user passes `--target=` to `ears-init`, the targeted folders shall be saved as `scope`, and later checks and compiles shall stay within them.
-  - Source: `README.md#L15`
+  - Source: `README.md#L15`, `#L24`
   - Depends: SK-ears-init-011
 
 ## Appendix A. Cross-file Chains

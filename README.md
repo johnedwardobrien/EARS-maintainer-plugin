@@ -21,7 +21,7 @@ Please submit any issues. Feel free to fork.
 ## Lifecycle
 
 1. **Install.** Nothing happens yet. The rules do nothing until `spec/EARS.md` exists.
-2. **Initialize manually.** Ask the agent to "initialize EARS" (the `ears-init` skill). It scans the markdown, asks you about every contradiction or ambiguity it finds, and then produces a Plan. That Plan includes the markdown cleanups and the spec build.
+2. **Initialize manually.** Ask the agent to "initialize EARS" (the `ears-init` skill). It scans the markdown, asks you about every contradiction or ambiguity it finds, and then produces a Plan. That Plan includes the markdown cleanups and the spec build. To start with only some folders, run `/ears-init --target=<folder>` (repeatable, or comma-separated). You can run it again later with other targets: folders that are already initialized are skipped, and only their coverage gaps are filled.
 3. **Execute the Plan.** This runs `ears-compile`, which writes `spec/` at the plugin root.
 4. **Always on.** From then on, `rules/ears-guard.mdc` runs `ears-check` before every edit or plan. Contradictions are put to you as questions. Every plan begins with "EARS Findings and Proposed Spec Updates" (`ears-update-plan`).
 
