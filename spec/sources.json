@@ -12,6 +12,6 @@
     {"path": "skills/ears-update-plan/SKILL.md", "section": "SK", "sha256": "0a5c1a2087d6a63a684aafa94c37435174c329811240ccdd030fe8124a6dad51", "compiledAt": "2026-12-10T19:30:00-08:00", "statements": ["SK-ears-update-plan-001", "SK-ears-update-plan-002", "SK-ears-update-plan-003", "SK-ears-update-plan-004"], "nextId": 5},
     {"path": "references/ears-syntax.md", "section": "RF", "sha256": "9ae90296a1ebf051004ab2d1a7e8ca1a77b78e41c28031ac1bb82b9843b22706", "compiledAt": "2026-12-10T19:30:00-08:00", "statements": ["RF-ears-syntax-001", "RF-ears-syntax-002", "RF-ears-syntax-003", "RF-ears-syntax-004"], "nextId": 5},
     {"path": "references/spec-format.md", "section": "RF", "sha256": "0796e5ab3b092e44500bc38818b6d1088781245f2cc95032d49faee7eee1dc55", "compiledAt": "2026-12-12T12:59:33-08:00", "statements": ["RF-spec-format-001", "RF-spec-format-002", "RF-spec-format-003"], "nextId": 4},
-    {"path": "README.md", "section": "OT", "sha256": "a5306c15876dcdea6c995bacada7bdb3a3fcb6abb10968d3cc6eb1e8f1d3c550", "compiledAt": "2026-12-12T12:59:33-08:00", "statements": ["OT-README-001", "OT-README-002"], "nextId": 3}
+    {"path": "README.md", "section": "OT", "sha256": "902daa3f2429fc43d0c90121e9cf623b0b2bef4d4697d2034e7a3c3fdb0010bf", "compiledAt": "2026-12-12T12:59:33-08:00", "statements": ["OT-README-001", "OT-README-002"], "nextId": 3}
   ]
 }
