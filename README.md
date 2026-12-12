@@ -2,7 +2,19 @@
 
 A Cursor plugin that keeps another Cursor plugin logically consistent. It turns every logic-bearing markdown file (skills, rules, references, agents, commands) into one master document of chained EARS statements and checks each later change against that document.
 
-Based on the work of [Alistair Mavin and the team at Rolls-Royce](https://alistairmavin.com/ears/). EARS is essentially a lightweight formatting for standardizing logical syllogisms to leverage them as sources of truth for syndicating prose markdown logical continuity in AI plugin repos (like Cursor plugins).
+Based on the work of [Alistair Mavin and the team at Rolls-Royce](https://alistairmavin.com/ears/). EARS is essentially a lightweight formatting for standardizing logical syllogisms to leverage them as sources of truth for syndicating prose markdown logical continuity throughout Cursor plugin repos.
+
+This is a **Proof Of Concept.** Try it out on a test branch of your plugin first to observe and review the master document. Depending on AI model chosen and how big your plugin is today, the first initialization and any issue remediation found through that might have larger costs. For example, my initialization on a 120k word Cursor plugin found 99 issues, 15 "major" logical contradictions. It cost a little over $100 using Opus 5.5 medium to remediate them all once I had provided answers to resolve the contradictions (circa December, 2026). After that the costs ideally for targeted changes shouldn't greatly inflate your regular plugin development costs. The EARS master doc can be removed at any time from your plugin with no cost (since it's only an additional QA layer, your plugin should never become dependent on it).
+
+## What it does
+What it does is fairly simple: it ingests and converts your all of the logic containing files in folder such as skills, rules, references, etc., distills and converts the prose markdown into EARS statements, and then creates a chained document that enumerates every file and discernible function. The result is a one large master document that is then consulted during future changes. Logical contradictions or gaps throughout the plugin are surfaced for resolution, and if all contradictions or gaps are resolved then the EARS master document is updated along with your changes to stay in sync. This helps provide a TDD-like (Test-Driven Development) style approach to making large 
+
+## How to use
+You must manually init your plugin by calling the /ears-init skill in your plugin's repo. After that, it will consult the EARS master document automatically on every new change and new plan.
+
+Check out my [blog post](https://www.johnobrien.dev/posts/ears-easy-approach-to-requirements-syntax-master-ledgers-for-syndicating-logical-coherence-in-markdown-plugins) that breaks down the reasons I created this plugin, including why it's uniquely called for to address gaps in large for large Cursor plugins. The same strategy could be refactored for other platforms (Codex, etc).
+
+Please submit any issues. Feel free to fork.
 
 ## Lifecycle
 
