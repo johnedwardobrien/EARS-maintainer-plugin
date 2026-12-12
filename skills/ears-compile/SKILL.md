@@ -8,11 +8,11 @@ description: Build or incrementally rebuild a plugin's spec/ folder (EARS.md mas
 This skill turns the plugin's markdown into `spec/`, following `../../references/spec-format.md` and `../../references/ears-syntax.md` exactly.
 
 ## Modes
-- **Full.** Use this when `spec/` does not exist or when the user asked for a rebuild. It processes every in-scope file.
+- **Full.** Use this when `spec/` does not exist or when the user asked for a rebuild. It processes every in-scope file within `scope` in `sources.json`, or every in-scope file if `scope` is absent.
 - **Incremental** (the default when `spec/sources.json` exists). It processes only drifted files: those with a changed hash, new files, and deleted files.
 
 ## Steps
-1. **Hash.** Compute the sha256 of every in-scope file and compare the results with `sources.json` to find the drift set.
+1. **Hash.** Compute the sha256 of every in-scope file (limited to `scope` when present) and compare the results with `sources.json` to find the drift set.
 2. **Extract.** For each drifted file, re-derive its functions and statements.
    - Keep the existing ID of any statement whose meaning is unchanged, even if its wording or lines moved.
    - Give changed meanings new IDs, taken from that file's `nextId`, and retire the old IDs.

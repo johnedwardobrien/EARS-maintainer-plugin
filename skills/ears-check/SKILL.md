@@ -8,7 +8,7 @@ description: Check a user request or pending change in an EARS-initialized plugi
 This skill applies only when `spec/EARS.md` exists at the plugin root.
 
 ## 1. Load
-Read `spec/EARS.md`, `spec/glossary.md`, and `spec/open-questions.md`. If `sources.json` shows drift, which means someone edited files outside the agent, then run `../ears-compile/SKILL.md` in incremental mode first.
+Read `spec/EARS.md`, `spec/glossary.md`, and `spec/open-questions.md`. If `sources.json` shows drift, which means someone edited files outside the agent, then run `../ears-compile/SKILL.md` in incremental mode first. If `sources.json` has a `scope` array, then make no EARS claims about files outside it, and say they are outside the spec's scope.
 
 ## 2. Map the request
 Translate the request into candidate EARS statements, using the glossary terms. Then list every existing statement ID that the request touches. A statement counts as touched if it shares a subject and an overlapping trigger, state, or response with the request, or if it lies on a Depends or Triggers chain that the request touches.

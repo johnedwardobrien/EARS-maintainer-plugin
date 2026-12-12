@@ -12,6 +12,8 @@ What it does is fairly simple: it ingests and converts your all of the logic con
 ## How to use
 You must manually init your plugin by calling the /ears-init skill in your plugin's repo. After that, it will consult the EARS master document automatically on every new change and new plan.
 
+To initialize only some folders, pass `--target=`, for example `/ears-init --target=skills/foo --target=rules` or `/ears-init --target=skills/foo,rules`. The targeted folders are saved as `scope` in `spec/sources.json`, and later checks and compiles stay within them. If any target is not a valid folder, init stops and shows help with the invalid values, the closest matching folders, and the usage line. Running `/ears-init` again on an existing spec skips files that are already initialized: it only checks that the master document covers them and adds any missing statements.
+
 Check out my [blog post](https://www.johnobrien.dev/posts/ears-easy-approach-to-requirements-syntax-master-ledgers-for-syndicating-logical-coherence-in-markdown-plugins) that breaks down the reasons I created this plugin, including why it's uniquely called for to address gaps in large Cursor plugins. The same strategy could be refactored for other platforms (Codex, etc).
 
 Please submit any issues. Feel free to fork.
