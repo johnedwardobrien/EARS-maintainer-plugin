@@ -1,8 +1,8 @@
-# EARS Prose Markdown Plugin Maintainer
+# EARS (Easy Approach to Requirements Syntax) Chained Statement Maintainer
 
 A Cursor plugin that keeps another Cursor plugin logically consistent. It turns every logic-bearing markdown file (skills, rules, references, agents, commands) into one master document of chained EARS statements and checks each later change against that document.
 
-Based on the work of [Alistair Mavin and the team at Rolls-Royce](https://alistairmavin.com/ears/)
+Based on the work of [Alistair Mavin and the team at Rolls-Royce](https://alistairmavin.com/ears/). EARS is essentially a lightweight formatting for standardizing logical syllogisms to leverage them as sources of truth for syndicating prose markdown logical continuity in AI plugin repos (like Cursor plugins).
 
 ## Lifecycle
 
